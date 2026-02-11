@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "igrova.blockvision.mixin",
+	"compatibilityLevel": "JAVA_8",
+	"mixins": [
+		"BlockVisionMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

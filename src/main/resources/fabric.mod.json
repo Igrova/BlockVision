@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "blockvision",
+	"version": "${version}",
+	"name": "BlockVision",
+	"description": "Now you can see normally while you inside a block!",
+	"authors": [
+		"Igrova"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/uexcTK1C",
+		"sources": "https://github.com/Igrova/BlockVision"
+	},
+	"license": "MIT",
+	"icon": "assets/blockvision/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"igrova.blockvision.BlockVision"
+		]
+	},
+	"mixins": [
+		"blockvision.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "1.21.x",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
